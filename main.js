@@ -4,10 +4,10 @@
 // ═══════════════════════════════════════════
 
 // ── Google 表單設定（留言會存到你的 Google 試算表）──
-const FORM_URL      = 'https://docs.google.com/forms/d/e/1FAIpQLSdxMO7JvuMLH4gJhOq0XfegeMHNNml34gbVgt1zp7Bspgsd8w/formResponse';
-const ENTRY_NAME    = 'entry.450055053';
-const ENTRY_MESSAGE = 'entry.1563429280';
-const ENTRY_EMAIL   = 'entry.1796219169';
+const FORM_URL      = 'https://docs.google.com/forms/d/e/1FAIpQLSeJkW25prF-0LRqGwwLuYP_NxtdmXabLrlJebMUKHxIn2JtTQ/formResponse';
+const ENTRY_NAME    = 'entry.716837895';
+const ENTRY_MESSAGE = 'entry.2037365094';
+const ENTRY_EMAIL   = 'entry.380564688';
 
 // ── 小工具：自動補上 images/ 路徑 ──
 function imgPath(src) {
